@@ -8,22 +8,22 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 
 ## 📚 Navegação
 
-- [🎯 Objetivos do projeto](#-objetivos-do-projeto)
-- [💎 Planos](#-planos)
-- [🛠️ Tecnologias](#️-tecnologias)
-- [📋 Funcionalidades](#-funcionalidades-planejadas)
-- [🚀 Pré-requisitos](#-pré-requisitos)
-- [📥 Instalação](#-instalação)
-- [📁 Estrutura do projeto](#-estrutura-do-projeto)
-- [🔐 Segurança](#-segurança)
-- [🗺️ Roadmap](#️-roadmap)
-- [🤝 Contribuição](#-contribuição)
+- [ Objetivos do projeto](#-objetivos-do-projeto)
+- [ Planos](#-planos)
+- [ Tecnologias](#️-tecnologias)
+- [ Funcionalidades](#-funcionalidades-planejadas)
+- [ Pré-requisitos](#-pré-requisitos)
+- [ Instalação](#-instalação)
+- [ Estrutura do projeto](#-estrutura-do-projeto)
+- [ Segurança](#-segurança)
+- [ Roadmap](#️-roadmap)
+- [ Contribuição](#-contribuição)
 
 ---
 
-> 🚧 **Status:** Em desenvolvimento. Algumas funcionalidades descritas neste README ainda são planejadas.
+>  **Status:** Em desenvolvimento. Algumas funcionalidades descritas neste README ainda são planejadas.
 
-## 🎯 Objetivos do projeto
+##  Objetivos do projeto
 
 - Melhorar o desempenho do Windows.
 - Oferecer otimizações voltadas para jogos.
@@ -32,7 +32,7 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 - Oferecer uma interface moderna e intuitiva.
 - Disponibilizar diferentes níveis de acesso por assinatura.
 
-## 💎 Planos
+##  Planos
 
 | Plano | Descrição |
 |---|---|
@@ -40,7 +40,7 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 | Pro | Mais opções de personalização e otimização. |
 | Plus | Acesso ampliado às funcionalidades do software. |
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 ### Interface
 - React
@@ -54,7 +54,7 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 - Supabase — autenticação e banco de dados.
 - Cloudflare Workers — API e lógica do servidor.
 
-## 📋 Funcionalidades planejadas
+##  Funcionalidades planejadas
 
 - [ ] Dashboard principal.
 - [ ] Identificação de hardware.
@@ -69,7 +69,7 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 - [ ] Sistema de whitelist.
 - [ ] Integração com o Discord.
 
-## 🚀 Pré-requisitos
+##  Pré-requisitos
 
 Antes de começar, você precisará ter instalado:
 
@@ -78,7 +78,7 @@ Antes de começar, você precisará ter instalado:
 - [Visual Studio Code](https://code.visualstudio.com/) (recomendado).
 - Git (opcional, para clonar o repositório).
 
-## 📥 Instalação
+##  Instalação
 
 **1. Clone o repositório:**
 
@@ -106,7 +106,7 @@ npm run dev
 
 O Vite disponibilizará um endereço local para acessar a interface, geralmente `http://localhost:5173/`.
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 optimizer/
@@ -122,13 +122,13 @@ optimizer/
 └── vite.config.ts
 ```
 
-## 🔐 Segurança
+##  Segurança
 
 O projeto pretende utilizar autenticação e validação de permissões no servidor.
 
 Chaves privadas, credenciais administrativas e segredos de API não devem ser armazenados no código público ou no aplicativo distribuído.
 
-## 🗺️ Roadmap
+##  Roadmap
 
 1. Construção da interface.
 2. Desenvolvimento do dashboard.
@@ -139,7 +139,7 @@ Chaves privadas, credenciais administrativas e segredos de API não devem ser ar
 7. Criação do painel administrativo.
 8. Testes e lançamento.
 
-## 🤝 Contribuição
+##  Contribuição
 
 Contribuições, sugestões e melhorias são bem-vindas.
 
