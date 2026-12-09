@@ -4,11 +4,24 @@
 
 O NEXUS Optimizer é um software de otimização para Windows desenvolvido com foco em desempenho, personalização e facilidade de uso.
 
-O objetivo é oferecer ferramentas para que os usuários possam analisar, configurar e otimizar seus computadores de acordo com suas necessidades.
+---
 
-> 🚧 **Status:** Em desenvolvimento. Algumas funcionalidades descritas neste README ainda são planejadas e não estão disponíveis.
+## 📚 Navegação
+
+- [🎯 Objetivos do projeto](#-objetivos-do-projeto)
+- [💎 Planos](#-planos)
+- [🛠️ Tecnologias](#️-tecnologias)
+- [📋 Funcionalidades](#-funcionalidades-planejadas)
+- [🚀 Pré-requisitos](#-pré-requisitos)
+- [📥 Instalação](#-instalação)
+- [📁 Estrutura do projeto](#-estrutura-do-projeto)
+- [🔐 Segurança](#-segurança)
+- [🗺️ Roadmap](#️-roadmap)
+- [🤝 Contribuição](#-contribuição)
 
 ---
+
+> 🚧 **Status:** Em desenvolvimento. Algumas funcionalidades descritas neste README ainda são planejadas.
 
 ## 🎯 Objetivos do projeto
 
@@ -21,15 +34,11 @@ O objetivo é oferecer ferramentas para que os usuários possam analisar, config
 
 ## 💎 Planos
 
-O NEXUS contará com três planos:
-
 | Plano | Descrição |
 |---|---|
 | Free | Acesso limitado às otimizações básicas. |
 | Pro | Mais opções de personalização e otimização. |
 | Plus | Acesso ampliado às funcionalidades do software. |
-
-Os limites e benefícios de cada plano serão definidos durante o desenvolvimento.
 
 ## 🛠️ Tecnologias
 
@@ -60,41 +69,42 @@ Os limites e benefícios de cada plano serão definidos durante o desenvolviment
 - [ ] Sistema de whitelist.
 - [ ] Integração com o Discord.
 
-## 🚀 Executando o projeto
+## 🚀 Pré-requisitos
 
-### Pré-requisitos
+Antes de começar, você precisará ter instalado:
 
-- Node.js
-- npm
-- Visual Studio Code (recomendado)
+- [Node.js](https://nodejs.org/)
+- npm (instalado junto com o Node.js).
+- [Visual Studio Code](https://code.visualstudio.com/) (recomendado).
+- Git (opcional, para clonar o repositório).
 
-### Instalação
+## 📥 Instalação
 
-Clone o repositório:
+**1. Clone o repositório:**
 
 ```bash
 git clone URL_DO_REPOSITORIO
 ```
 
-Entre na pasta:
+**2. Entre na pasta do projeto:**
 
 ```bash
 cd optimizer
 ```
 
-Instale as dependências:
+**3. Instale as dependências:**
 
 ```bash
 npm install
 ```
 
-Inicie o servidor de desenvolvimento:
+**4. Inicie o servidor de desenvolvimento:**
 
 ```bash
 npm run dev
 ```
 
-O Vite disponibilizará um endereço local para acessar a interface.
+O Vite disponibilizará um endereço local para acessar a interface, geralmente `http://localhost:5173/`.
 
 ## 📁 Estrutura do projeto
 
@@ -129,9 +139,7 @@ Chaves privadas, credenciais administrativas e segredos de API não devem ser ar
 7. Criação do painel administrativo.
 8. Testes e lançamento.
 
----
-
-## 📌 Contribuição
+## 🤝 Contribuição
 
 Contribuições, sugestões e melhorias são bem-vindas.
 
