@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080823;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 230px;
+  min-height: 100vh;
+  background: #100d3d;
+  border-right: 1px solid #242052;
+  padding: 20px 12px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 35px;
+  padding: 5px;
+}
+
+.logo span {
+  color: #29b6ff;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu-title {
+  color: #77799d;
+  font-size: 11px;
+  font-weight: bold;
+  margin: 15px 5px 8px;
+}
+
+.menu button {
+  background: transparent;
+  border: none;
+  color: #a7a8c7;
+  text-align: left;
+  padding: 11px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu button:hover {
+  background: #201c59;
+  color: white;
+  transform: scale(1.05);
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+}
+
+.main-content h1 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.menu button.active {
+  background: #25205e;
+  color: white;
+}
