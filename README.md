@@ -1,4 +1,4 @@
-# ⚡ NEXUS Optimizer
+#  NEXUS Optimizer
 
 **Otimização, desempenho e controle do seu Windows.**
 
@@ -6,7 +6,7 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 
 ---
 
-## 📚 Navegação
+##  Navegação
 
 - [ Objetivos do projeto](#-objetivos-do-projeto)
 - [ Planos](#-planos)
