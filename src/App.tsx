@@ -21,6 +21,7 @@ import {
   Zap,
 } from "lucide-react";
 import "./App.css";
+import TempCleaner from "./TempCleaner";
 
 const menuItems = [
   { title: "Dashboard", icon: LayoutDashboard, section: "GERAL" },
@@ -305,6 +306,8 @@ function App() {
               <span>VERSION 0.1.0</span>
             </footer>
           </div>
+                ) : pagina === "Limpeza" ? (
+          <TempCleaner />
         ) : (
           <div className="empty-page">
             <div className="empty-icon"><Power size={30} /></div>
