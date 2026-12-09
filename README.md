@@ -10,10 +10,8 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 
 - [ Objetivos do projeto](#-objetivos-do-projeto)
 - [ Planos](#-planos)
-- [ Tecnologias](#️-tecnologias)
 - [ Funcionalidades](#-funcionalidades-planejadas)
 - [ Pré-requisitos](#-pré-requisitos)
-- [ Instalação](#-instalação)
 - [ Estrutura do projeto](#-estrutura-do-projeto)
 - [ Segurança](#-segurança)
 - [ Roadmap](#️-roadmap)
@@ -40,20 +38,6 @@ O NEXUS Optimizer é um software de otimização para Windows desenvolvido com f
 | Pro | Mais opções de personalização e otimização. |
 | Plus | Acesso ampliado às funcionalidades do software. |
 
-##  Tecnologias
-
-### Interface
-- React
-- TypeScript
-- CSS
-- Vite
-
-### Tecnologias planejadas
-- Tauri 2 — aplicação desktop para Windows.
-- Rust — integração com recursos nativos do Windows.
-- Supabase — autenticação e banco de dados.
-- Cloudflare Workers — API e lógica do servidor.
-
 ##  Funcionalidades planejadas
 
 - [ ] Dashboard principal.
@@ -76,35 +60,10 @@ Antes de começar, você precisará ter instalado:
 - [Node.js](https://nodejs.org/)
 - npm (instalado junto com o Node.js).
 - [Visual Studio Code](https://code.visualstudio.com/) (recomendado).
-- Git (opcional, para clonar o repositório).
 
 ##  Instalação
 
-**1. Clone o repositório:**
-
-```bash
-git clone URL_DO_REPOSITORIO
-```
-
-**2. Entre na pasta do projeto:**
-
-```bash
-cd optimizer
-```
-
-**3. Instale as dependências:**
-
-```bash
-npm install
-```
-
-**4. Inicie o servidor de desenvolvimento:**
-
-```bash
-npm run dev
-```
-
-O Vite disponibilizará um endereço local para acessar a interface, geralmente `http://localhost:5173/`.
+Tendo as dependências já instaladas,procure o instalador do app em 
 
 ##  Estrutura do projeto
 
